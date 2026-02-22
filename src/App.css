@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #3e65fe;
+}
+.logo-box{
+    background: #fff;
+    padding: 30px 120px;
+    width: 550px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    text-align: center;
+    border-radius: 10px;
+    border: 2pm solid #999;
+
+
+
+}
+.twiterlogo{
+    width: 30px;
+    margin-bottom: 20px;
+
+}
+.logo-box h2{
+    font-weight: 500;
+    margin-bottom: 20px;
+
+}
+.logo-box button img{
+width: 20px;
+
+}
+.logo-box button{
+    font-weight: 500;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    padding: 10px 0;
+    width: 100%;
+    border-radius: 20px;
+    height:30px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    border: 1px solid #999;
+}
+.logo-box button img{
+    margin-right: 15px;
+}
+.logo-box span{
+    display: block;
+    width: 40px;
+    margin: auto;
+    font-size: 18px;
+    background: #fff;
+    margin-bottom: 10px;
+    margin-top: -12px;
+    text-align: center;
+}
+.logo-box input{
+    width: 100%;
+    border-radius: 5px;
+    height: 40px;
+    font-weight: 500;
+    background: transparent;
+    text-align: center;
+    color: #999;
+    border: 1px solid #999;
+    margin-bottom: 20px;
+}
+.logo-box form button{
+    background: black;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.logo-box p{
+   font-size: 18px;
+
+}
+.logo-box a{
+    color: #3e65fe;
+    margin-left: 40px;
+    cursor: pointer;
+}
